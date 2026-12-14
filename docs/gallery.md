@@ -16,6 +16,8 @@ By generation 38 the fastest entrant took 8.28 s. Look at **Финиши · по
 
 [![Generation 38 reaching the ten-metre line with 301.5 energy units left](images/finish.png)](images/finish.png)
 
+[View the generation 38 finish without the interface](images/forma.png). This frame inspired the illustrated banner.
+
 ## 3. Where the energy went
 
 **Решения и затраты** opens the selected individual's ledger. This body spent 88 units on assembly and 108.80 on mechanical work. The controller flagged possible slip but kept its mode. No reward is attached to switching modes.

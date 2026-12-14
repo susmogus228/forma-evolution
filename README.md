@@ -1,4 +1,4 @@
-[![A two-wheel creature crossing the ten-metre line in FORMA](docs/images/forma.png)](docs/gallery.md)
+[![FORMA. A wheel lines up with the drive hub of a modular robot](docs/images/forma-banner.png)](docs/gallery.md)
 
 # FORMA · Evolution of mechanical creatures
 

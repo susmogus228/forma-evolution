@@ -5,4 +5,4 @@
 - [Blender](https://www.blender.org/) is an optional tool for generating the visual geometry. Its executable and system fonts are not distributed here.
 - The optional [capture script](engine/capture.py) uses Playwright, Chromium or Chrome, and FFmpeg. These tools are installed separately.
 
-Project-specific geometry comes from the [Blender generators](blender/README.md). The cover and the [application screenshots](docs/gallery.md) show the local simulation.
+Project-specific geometry comes from the [Blender generators](blender/README.md). The [screenshots](docs/gallery.md) show the local simulation. We used ImageGen to illustrate the [banner](docs/images/forma-banner.png) based on a [frame from generation 38](docs/images/forma.png).

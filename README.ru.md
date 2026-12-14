@@ -1,4 +1,4 @@
-[![Существо пересекает финишную черту на полигоне FORMA](docs/images/forma.png)](docs/gallery.md)
+[![FORMA. Колесо перед установкой на привод модульного робота](docs/images/forma-banner.png)](docs/gallery.md)
 
 # FORMA · Эволюция механических существ
 
