@@ -1,0 +1,33 @@
+# Local workspace
+/.venv/
+/.incline/
+/work/
+/outputs/
+/AGENTS.md
+/CONTEXT.md
+/BLENDER_ADDONS.md
+/docs/mechanical-life.md
+
+# Runtime state and internal experiment notes
+/engine/work/
+/engine/sessions*/
+/engine/experiments/
+/engine/README.md
+/engine/VERIFICATION.md
+*.sqlite*
+*.db
+*.log
+*.tmp
+*.mp4
+*.zip
+*.blend*
+/blender/stage-world.json
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

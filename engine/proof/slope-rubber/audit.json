@@ -1,0 +1,1503 @@
+{
+  "proof": [
+    {
+      "maxGapMM": 0.00014148736432581359,
+      "maxRotationEntryError": 2.895208131362126e-07,
+      "frames": 502,
+      "id": 14,
+      "branches": [
+        [
+          "Flex",
+          []
+        ],
+        [
+          "Flex",
+          [
+            [
+              "Accel",
+              []
+            ]
+          ]
+        ],
+        [
+          "Motor",
+          []
+        ]
+      ],
+      "paths": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "nu": 1,
+      "joints": 3
+    },
+    {
+      "maxGapMM": 0.00014148736432581359,
+      "maxRotationEntryError": 2.895208131362126e-07,
+      "frames": 502,
+      "id": 39,
+      "branches": [
+        [
+          "Flex",
+          []
+        ],
+        [
+          "Flex",
+          [
+            [
+              "Accel",
+              []
+            ]
+          ]
+        ],
+        [
+          "Motor",
+          []
+        ]
+      ],
+      "paths": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "nu": 1,
+      "joints": 3
+    },
+    {
+      "maxGapMM": 0.00015288548646554787,
+      "maxRotationEntryError": 2.758251674557066e-07,
+      "frames": 502,
+      "id": 95,
+      "branches": [
+        [
+          "Beam180",
+          []
+        ],
+        [
+          "Beam180",
+          [
+            [
+              "Accel",
+              []
+            ]
+          ]
+        ],
+        [
+          "Motor",
+          []
+        ]
+      ],
+      "paths": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "nu": 1,
+      "joints": 1
+    },
+    {
+      "maxGapMM": 0.00015304884034613816,
+      "maxRotationEntryError": 2.8643578402090617e-07,
+      "frames": 502,
+      "id": 106,
+      "branches": [
+        [
+          "Beam180",
+          []
+        ],
+        [
+          "Beam180",
+          [
+            [
+              "Accel",
+              []
+            ]
+          ]
+        ],
+        [
+          "Motor",
+          []
+        ]
+      ],
+      "paths": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "nu": 1,
+      "joints": 1
+    },
+    {
+      "maxGapMM": 0.0001537229395543662,
+      "maxRotationEntryError": 2.88462309702166e-07,
+      "frames": 502,
+      "id": 131,
+      "branches": [
+        [
+          "Beam180",
+          []
+        ],
+        [
+          "Beam180",
+          [
+            [
+              "Accel",
+              []
+            ]
+          ]
+        ],
+        [
+          "Motor",
+          []
+        ]
+      ],
+      "paths": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "nu": 1,
+      "joints": 1
+    },
+    {
+      "maxGapMM": 0.0001481237271075059,
+      "maxRotationEntryError": 3.7918578843498807e-07,
+      "frames": 502,
+      "id": 180,
+      "branches": [
+        [
+          "Servo",
+          []
+        ],
+        [
+          "Servo",
+          []
+        ],
+        [
+          "Motor",
+          [
+            [
+              "Flex",
+              []
+            ]
+          ]
+        ],
+        [
+          "Motor",
+          []
+        ]
+      ],
+      "paths": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          0,
+          5
+        ]
+      ],
+      "nu": 4,
+      "joints": 5
+    },
+    {
+      "maxGapMM": 0.0001481237271075059,
+      "maxRotationEntryError": 3.7918578843498807e-07,
+      "frames": 502,
+      "id": 226,
+      "branches": [
+        [
+          "Servo",
+          []
+        ],
+        [
+          "Servo",
+          []
+        ],
+        [
+          "Motor",
+          [
+            [
+              "Flex",
+              []
+            ]
+          ]
+        ],
+        [
+          "Motor",
+          []
+        ]
+      ],
+      "paths": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          0,
+          5
+        ]
+      ],
+      "nu": 4,
+      "joints": 5
+    },
+    {
+      "maxGapMM": 0.00014709619423415888,
+      "maxRotationEntryError": 3.452379995216859e-07,
+      "frames": 502,
+      "id": 265,
+      "branches": [
+        [
+          "Servo",
+          []
+        ],
+        [
+          "Servo",
+          []
+        ],
+        [
+          "Motor",
+          [
+            [
+              "Flex",
+              []
+            ]
+          ]
+        ],
+        [
+          "Motor",
+          []
+        ]
+      ],
+      "paths": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          0,
+          5
+        ]
+      ],
+      "nu": 4,
+      "joints": 5
+    },
+    {
+      "maxGapMM": 0.00014709619423415888,
+      "maxRotationEntryError": 3.452379995216859e-07,
+      "frames": 502,
+      "id": 359,
+      "branches": [
+        [
+          "Servo",
+          []
+        ],
+        [
+          "Servo",
+          []
+        ],
+        [
+          "Motor",
+          [
+            [
+              "Flex",
+              []
+            ]
+          ]
+        ],
+        [
+          "Motor",
+          []
+        ]
+      ],
+      "paths": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          0,
+          5
+        ]
+      ],
+      "nu": 4,
+      "joints": 5
+    },
+    {
+      "maxGapMM": 0.00014782141604624958,
+      "maxRotationEntryError": 2.9217531923725337e-07,
+      "frames": 501,
+      "id": 412,
+      "branches": [
+        [
+          "Contact",
+          []
+        ],
+        [
+          "Contact",
+          []
+        ],
+        [
+          "Servo",
+          []
+        ],
+        [
+          "Servo",
+          [
+            [
+              "Beam180",
+              []
+            ]
+          ]
+        ],
+        [
+          "Beam180",
+          []
+        ]
+      ],
+      "paths": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4,
+          5
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "nu": 2,
+      "joints": 2
+    },
+    {
+      "maxGapMM": 0.00014782141604624958,
+      "maxRotationEntryError": 2.9217531923725337e-07,
+      "frames": 501,
+      "id": 417,
+      "branches": [
+        [
+          "Contact",
+          []
+        ],
+        [
+          "Contact",
+          []
+        ],
+        [
+          "Servo",
+          []
+        ],
+        [
+          "Servo",
+          [
+            [
+              "Beam180",
+              []
+            ]
+          ]
+        ],
+        [
+          "Beam180",
+          []
+        ]
+      ],
+      "paths": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4,
+          5
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "nu": 2,
+      "joints": 2
+    },
+    {
+      "maxGapMM": 0.00014803631664991648,
+      "maxRotationEntryError": 3.0569688281786855e-07,
+      "frames": 501,
+      "id": 461,
+      "branches": [
+        [
+          "Contact",
+          []
+        ],
+        [
+          "Contact",
+          []
+        ],
+        [
+          "Servo",
+          []
+        ],
+        [
+          "Servo",
+          [
+            [
+              "Beam180",
+              []
+            ]
+          ]
+        ],
+        [
+          "Beam180",
+          []
+        ]
+      ],
+      "paths": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4,
+          5
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "nu": 2,
+      "joints": 2
+    },
+    {
+      "maxGapMM": 0.00014803631664991648,
+      "maxRotationEntryError": 3.0569688281786855e-07,
+      "frames": 501,
+      "id": 482,
+      "branches": [
+        [
+          "Contact",
+          []
+        ],
+        [
+          "Contact",
+          []
+        ],
+        [
+          "Servo",
+          []
+        ],
+        [
+          "Servo",
+          [
+            [
+              "Beam180",
+              []
+            ]
+          ]
+        ],
+        [
+          "Beam180",
+          []
+        ]
+      ],
+      "paths": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4,
+          5
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "nu": 2,
+      "joints": 2
+    },
+    {
+      "maxGapMM": 0.00013910984556373413,
+      "maxRotationEntryError": 3.5643571810294993e-07,
+      "frames": 501,
+      "id": 542,
+      "branches": [
+        [
+          "Contact",
+          []
+        ],
+        [
+          "Contact",
+          []
+        ],
+        [
+          "Servo",
+          []
+        ],
+        [
+          "Servo",
+          [
+            [
+              "Beam180",
+              []
+            ]
+          ]
+        ]
+      ],
+      "paths": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4,
+          5
+        ]
+      ],
+      "nu": 2,
+      "joints": 2
+    },
+    {
+      "maxGapMM": 0.00015174755384202504,
+      "maxRotationEntryError": 3.183731179887822e-07,
+      "frames": 501,
+      "id": 558,
+      "branches": [
+        [
+          "Contact",
+          []
+        ],
+        [
+          "Contact",
+          []
+        ],
+        [
+          "Servo",
+          []
+        ],
+        [
+          "Servo",
+          [
+            [
+              "Beam180",
+              []
+            ]
+          ]
+        ]
+      ],
+      "paths": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4,
+          5
+        ]
+      ],
+      "nu": 2,
+      "joints": 2
+    },
+    {
+      "maxGapMM": 0.00015174755384202504,
+      "maxRotationEntryError": 3.183731179887822e-07,
+      "frames": 501,
+      "id": 614,
+      "branches": [
+        [
+          "Contact",
+          []
+        ],
+        [
+          "Contact",
+          []
+        ],
+        [
+          "Servo",
+          []
+        ],
+        [
+          "Servo",
+          [
+            [
+              "Beam180",
+              []
+            ]
+          ]
+        ]
+      ],
+      "paths": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4,
+          5
+        ]
+      ],
+      "nu": 2,
+      "joints": 2
+    },
+    {
+      "maxGapMM": 0.00015391500183282514,
+      "maxRotationEntryError": 5.77225125697467e-07,
+      "frames": 502,
+      "id": 729,
+      "branches": [
+        [
+          "Contact",
+          []
+        ],
+        [
+          "Contact",
+          []
+        ],
+        [
+          "Servo",
+          [
+            [
+              "Fork",
+              [
+                [
+                  "Beam180",
+                  [
+                    [
+                      "Beam180",
+                      []
+                    ]
+                  ]
+                ],
+                [
+                  "Contact",
+                  []
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "Servo",
+          [
+            [
+              "Beam180",
+              [
+                [
+                  "Wheel",
+                  []
+                ]
+              ]
+            ]
+          ]
+        ]
+      ],
+      "paths": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3,
+          7,
+          8,
+          10
+        ],
+        [
+          0,
+          3,
+          7,
+          9
+        ],
+        [
+          0,
+          4,
+          5,
+          6
+        ]
+      ],
+      "nu": 2,
+      "joints": 3
+    },
+    {
+      "maxGapMM": 0.00015121674123873835,
+      "maxRotationEntryError": 5.265901223960867e-07,
+      "frames": 501,
+      "id": 740,
+      "branches": [
+        [
+          "Contact",
+          []
+        ],
+        [
+          "Contact",
+          []
+        ],
+        [
+          "Servo",
+          [
+            [
+              "Fork",
+              [
+                [
+                  "Beam180",
+                  []
+                ],
+                [
+                  "Contact",
+                  []
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "Servo",
+          [
+            [
+              "Beam180",
+              [
+                [
+                  "Wheel",
+                  []
+                ]
+              ]
+            ]
+          ]
+        ]
+      ],
+      "paths": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3,
+          7,
+          8
+        ],
+        [
+          0,
+          3,
+          7,
+          9
+        ],
+        [
+          0,
+          4,
+          5,
+          6
+        ]
+      ],
+      "nu": 2,
+      "joints": 3
+    },
+    {
+      "maxGapMM": 0.00015987350237026078,
+      "maxRotationEntryError": 5.797638563675989e-07,
+      "frames": 501,
+      "id": 771,
+      "branches": [
+        [
+          "Contact",
+          []
+        ],
+        [
+          "Contact",
+          []
+        ],
+        [
+          "Servo",
+          [
+            [
+              "Fork",
+              [
+                [
+                  "Beam180",
+                  []
+                ],
+                [
+                  "Contact",
+                  []
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "Servo",
+          [
+            [
+              "Beam180",
+              [
+                [
+                  "Wheel",
+                  []
+                ]
+              ]
+            ]
+          ]
+        ]
+      ],
+      "paths": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3,
+          7,
+          8
+        ],
+        [
+          0,
+          3,
+          7,
+          9
+        ],
+        [
+          0,
+          4,
+          5,
+          6
+        ]
+      ],
+      "nu": 2,
+      "joints": 3
+    },
+    {
+      "maxGapMM": 0.00015455937533257017,
+      "maxRotationEntryError": 5.567572219922212e-07,
+      "frames": 403,
+      "id": 799,
+      "branches": [
+        [
+          "Contact",
+          []
+        ],
+        [
+          "Contact",
+          []
+        ],
+        [
+          "Servo",
+          [
+            [
+              "Fork",
+              [
+                [
+                  "Beam180",
+                  [
+                    [
+                      "Beam180",
+                      []
+                    ]
+                  ]
+                ],
+                [
+                  "Contact",
+                  []
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "Servo",
+          [
+            [
+              "Beam180",
+              [
+                [
+                  "Wheel",
+                  []
+                ]
+              ]
+            ]
+          ]
+        ]
+      ],
+      "paths": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3,
+          7,
+          8,
+          10
+        ],
+        [
+          0,
+          3,
+          7,
+          9
+        ],
+        [
+          0,
+          4,
+          5,
+          6
+        ]
+      ],
+      "nu": 2,
+      "joints": 3
+    }
+  ],
+  "entries": [
+    {
+      "id": 14,
+      "generation": 1,
+      "number": 15,
+      "parent": null,
+      "mutations": [],
+      "clip": 0,
+      "changed": false,
+      "finishes": 0
+    },
+    {
+      "id": 39,
+      "generation": 2,
+      "number": 8,
+      "parent": 14,
+      "mutations": [
+        "deep"
+      ],
+      "clip": 1,
+      "changed": false,
+      "finishes": 0
+    },
+    {
+      "id": 95,
+      "generation": 3,
+      "number": 32,
+      "parent": 39,
+      "mutations": [
+        "taste[16]",
+        "threshold"
+      ],
+      "clip": 2,
+      "changed": true,
+      "finishes": 0
+    },
+    {
+      "id": 106,
+      "generation": 4,
+      "number": 11,
+      "parent": 95,
+      "mutations": [
+        "drive",
+        "affinity[12]",
+        "orient[3]"
+      ],
+      "clip": 3,
+      "changed": false,
+      "finishes": 0
+    },
+    {
+      "id": 131,
+      "generation": 5,
+      "number": 4,
+      "parent": 106,
+      "mutations": [
+        "drive",
+        "taste[22]",
+        "pace",
+        "amplitude",
+        "orient[2]"
+      ],
+      "clip": 4,
+      "changed": false,
+      "finishes": 0
+    },
+    {
+      "id": 180,
+      "generation": 6,
+      "number": 21,
+      "parent": 131,
+      "mutations": [
+        "steering",
+        "seed"
+      ],
+      "clip": 5,
+      "changed": true,
+      "finishes": 0
+    },
+    {
+      "id": 192,
+      "generation": 7,
+      "number": 1,
+      "parent": 180,
+      "mutations": [],
+      "clip": 5,
+      "changed": false,
+      "finishes": 0
+    },
+    {
+      "id": 226,
+      "generation": 8,
+      "number": 3,
+      "parent": 192,
+      "mutations": [
+        "lateral"
+      ],
+      "clip": 6,
+      "changed": false,
+      "finishes": 0
+    },
+    {
+      "id": 265,
+      "generation": 9,
+      "number": 10,
+      "parent": 226,
+      "mutations": [
+        "steering",
+        "symmetry",
+        "feedback",
+        "orient[0]"
+      ],
+      "clip": 7,
+      "changed": false,
+      "finishes": 0
+    },
+    {
+      "id": 288,
+      "generation": 10,
+      "number": 1,
+      "parent": 265,
+      "mutations": [],
+      "clip": 7,
+      "changed": false,
+      "finishes": 0
+    },
+    {
+      "id": 320,
+      "generation": 11,
+      "number": 1,
+      "parent": 288,
+      "mutations": [],
+      "clip": 7,
+      "changed": false,
+      "finishes": 0
+    },
+    {
+      "id": 359,
+      "generation": 12,
+      "number": 8,
+      "parent": 320,
+      "mutations": [
+        "taste[38]",
+        "feedback",
+        "orient[3]",
+        "orient[2]"
+      ],
+      "clip": 8,
+      "changed": false,
+      "finishes": 0
+    },
+    {
+      "id": 412,
+      "generation": 13,
+      "number": 29,
+      "parent": 359,
+      "mutations": [
+        "orient[0]",
+        "affinity[15]",
+        "seed"
+      ],
+      "clip": 9,
+      "changed": true,
+      "finishes": 0
+    },
+    {
+      "id": 417,
+      "generation": 14,
+      "number": 2,
+      "parent": 412,
+      "mutations": [
+        "growth",
+        "taste[32]",
+        "feedback",
+        "taste[40]",
+        "sync"
+      ],
+      "clip": 10,
+      "changed": false,
+      "finishes": 0
+    },
+    {
+      "id": 461,
+      "generation": 15,
+      "number": 14,
+      "parent": 417,
+      "mutations": [
+        "phase",
+        "amplitude",
+        "affinity[14]",
+        "affinity[11]"
+      ],
+      "clip": 11,
+      "changed": false,
+      "finishes": 0
+    },
+    {
+      "id": 482,
+      "generation": 16,
+      "number": 3,
+      "parent": 461,
+      "mutations": [
+        "taste[27]"
+      ],
+      "clip": 12,
+      "changed": false,
+      "finishes": 0
+    },
+    {
+      "id": 542,
+      "generation": 17,
+      "number": 31,
+      "parent": 482,
+      "mutations": [
+        "thrift",
+        "drive"
+      ],
+      "clip": 13,
+      "changed": true,
+      "finishes": 0
+    },
+    {
+      "id": 558,
+      "generation": 18,
+      "number": 15,
+      "parent": 542,
+      "mutations": [
+        "amplitude",
+        "growth",
+        "affinity[8]",
+        "affinity[11]"
+      ],
+      "clip": 14,
+      "changed": false,
+      "finishes": 0
+    },
+    {
+      "id": 576,
+      "generation": 19,
+      "number": 1,
+      "parent": 558,
+      "mutations": [],
+      "clip": 14,
+      "changed": false,
+      "finishes": 0
+    },
+    {
+      "id": 614,
+      "generation": 20,
+      "number": 7,
+      "parent": 576,
+      "mutations": [
+        "lateral"
+      ],
+      "clip": 15,
+      "changed": false,
+      "finishes": 0
+    },
+    {
+      "id": 648,
+      "generation": 21,
+      "number": 9,
+      "parent": 614,
+      "mutations": [],
+      "clip": 15,
+      "changed": false,
+      "finishes": 0
+    },
+    {
+      "id": 688,
+      "generation": 22,
+      "number": 17,
+      "parent": 648,
+      "mutations": [],
+      "clip": 15,
+      "changed": false,
+      "finishes": 0
+    },
+    {
+      "id": 729,
+      "generation": 23,
+      "number": 26,
+      "parent": 688,
+      "mutations": [
+        "feedback",
+        "drive",
+        "deep",
+        "taste[42]",
+        "steering"
+      ],
+      "clip": 16,
+      "changed": true,
+      "finishes": 0
+    },
+    {
+      "id": 740,
+      "generation": 24,
+      "number": 5,
+      "parent": 729,
+      "mutations": [
+        "threshold",
+        "pace"
+      ],
+      "clip": 17,
+      "changed": true,
+      "finishes": 0
+    },
+    {
+      "id": 771,
+      "generation": 25,
+      "number": 4,
+      "parent": 740,
+      "mutations": [
+        "phase",
+        "drive"
+      ],
+      "clip": 18,
+      "changed": false,
+      "finishes": 0
+    },
+    {
+      "id": 800,
+      "generation": 26,
+      "number": 1,
+      "parent": 771,
+      "mutations": [],
+      "clip": 18,
+      "changed": false,
+      "finishes": 0
+    },
+    {
+      "id": 832,
+      "generation": 27,
+      "number": 1,
+      "parent": 800,
+      "mutations": [],
+      "clip": 18,
+      "changed": false,
+      "finishes": 0
+    },
+    {
+      "id": 864,
+      "generation": 28,
+      "number": 1,
+      "parent": 832,
+      "mutations": [],
+      "clip": 18,
+      "changed": false,
+      "finishes": 0
+    },
+    {
+      "id": 896,
+      "generation": 29,
+      "number": 1,
+      "parent": 864,
+      "mutations": [],
+      "clip": 18,
+      "changed": false,
+      "finishes": 0
+    },
+    {
+      "id": 928,
+      "generation": 30,
+      "number": 1,
+      "parent": 896,
+      "mutations": [],
+      "clip": 18,
+      "changed": false,
+      "finishes": 0
+    },
+    {
+      "id": 799,
+      "generation": 25,
+      "number": 32,
+      "parent": 738,
+      "mutations": [
+        "amplitude"
+      ],
+      "clip": 19,
+      "changed": false,
+      "finishes": 0
+    }
+  ]
+}

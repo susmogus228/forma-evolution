@@ -1,0 +1,1986 @@
+{
+  "proof": [
+    {
+      "maxGapMM": 0.00014148736432581359,
+      "maxRotationEntryError": 2.895208131362126e-07,
+      "frames": 502,
+      "id": 14,
+      "branches": [
+        [
+          "Flex",
+          []
+        ],
+        [
+          "Flex",
+          [
+            [
+              "Accel",
+              []
+            ]
+          ]
+        ],
+        [
+          "Motor",
+          []
+        ]
+      ],
+      "paths": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "nu": 1,
+      "joints": 3
+    },
+    {
+      "maxGapMM": 0.00014148736432581359,
+      "maxRotationEntryError": 2.895208131362126e-07,
+      "frames": 502,
+      "id": 39,
+      "branches": [
+        [
+          "Flex",
+          []
+        ],
+        [
+          "Flex",
+          [
+            [
+              "Accel",
+              []
+            ]
+          ]
+        ],
+        [
+          "Motor",
+          []
+        ]
+      ],
+      "paths": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "nu": 1,
+      "joints": 3
+    },
+    {
+      "maxGapMM": 0.00015288548646554787,
+      "maxRotationEntryError": 2.758251674557066e-07,
+      "frames": 502,
+      "id": 95,
+      "branches": [
+        [
+          "Beam180",
+          []
+        ],
+        [
+          "Beam180",
+          [
+            [
+              "Accel",
+              []
+            ]
+          ]
+        ],
+        [
+          "Motor",
+          []
+        ]
+      ],
+      "paths": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "nu": 1,
+      "joints": 1
+    },
+    {
+      "maxGapMM": 0.00015304884034613816,
+      "maxRotationEntryError": 2.8643578402090617e-07,
+      "frames": 502,
+      "id": 106,
+      "branches": [
+        [
+          "Beam180",
+          []
+        ],
+        [
+          "Beam180",
+          [
+            [
+              "Accel",
+              []
+            ]
+          ]
+        ],
+        [
+          "Motor",
+          []
+        ]
+      ],
+      "paths": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "nu": 1,
+      "joints": 1
+    },
+    {
+      "maxGapMM": 0.0001537229395543662,
+      "maxRotationEntryError": 2.88462309702166e-07,
+      "frames": 502,
+      "id": 131,
+      "branches": [
+        [
+          "Beam180",
+          []
+        ],
+        [
+          "Beam180",
+          [
+            [
+              "Accel",
+              []
+            ]
+          ]
+        ],
+        [
+          "Motor",
+          []
+        ]
+      ],
+      "paths": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "nu": 1,
+      "joints": 1
+    },
+    {
+      "maxGapMM": 0.00015498111524763625,
+      "maxRotationEntryError": 3.9192245071539844e-07,
+      "frames": 502,
+      "id": 180,
+      "branches": [
+        [
+          "Servo",
+          []
+        ],
+        [
+          "Servo",
+          []
+        ],
+        [
+          "Motor",
+          [
+            [
+              "Flex",
+              []
+            ]
+          ]
+        ],
+        [
+          "Motor",
+          []
+        ]
+      ],
+      "paths": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          0,
+          5
+        ]
+      ],
+      "nu": 4,
+      "joints": 5
+    },
+    {
+      "maxGapMM": 0.0001541569979862501,
+      "maxRotationEntryError": 3.3358292206298046e-07,
+      "frames": 502,
+      "id": 199,
+      "branches": [
+        [
+          "Servo",
+          []
+        ],
+        [
+          "Servo",
+          []
+        ],
+        [
+          "Motor",
+          [
+            [
+              "Flex",
+              []
+            ]
+          ]
+        ],
+        [
+          "Motor",
+          []
+        ]
+      ],
+      "paths": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          0,
+          5
+        ]
+      ],
+      "nu": 4,
+      "joints": 5
+    },
+    {
+      "maxGapMM": 0.0001700033201361518,
+      "maxRotationEntryError": 3.4429953582604256e-07,
+      "frames": 501,
+      "id": 319,
+      "branches": [
+        [
+          "Beam240",
+          [
+            [
+              "Beam240",
+              [
+                [
+                  "Motor",
+                  []
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "Beam240",
+          []
+        ],
+        [
+          "Motor",
+          []
+        ],
+        [
+          "Motor",
+          []
+        ],
+        [
+          "Motor",
+          []
+        ],
+        [
+          "Motor",
+          []
+        ]
+      ],
+      "paths": [
+        [
+          0,
+          1,
+          3,
+          7
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          8
+        ]
+      ],
+      "nu": 5,
+      "joints": 5
+    },
+    {
+      "maxGapMM": 0.00016204182687125948,
+      "maxRotationEntryError": 3.6746581577595805e-07,
+      "frames": 501,
+      "id": 321,
+      "branches": [
+        [
+          "Beam240",
+          [
+            [
+              "Beam240",
+              [
+                [
+                  "Motor",
+                  []
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "Beam240",
+          []
+        ],
+        [
+          "Motor",
+          []
+        ],
+        [
+          "Motor",
+          []
+        ],
+        [
+          "Motor",
+          []
+        ],
+        [
+          "Motor",
+          []
+        ]
+      ],
+      "paths": [
+        [
+          0,
+          1,
+          3,
+          7
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          8
+        ]
+      ],
+      "nu": 5,
+      "joints": 5
+    },
+    {
+      "maxGapMM": 0.00016807313276140934,
+      "maxRotationEntryError": 3.679075959439615e-07,
+      "frames": 501,
+      "id": 366,
+      "branches": [
+        [
+          "Beam240",
+          [
+            [
+              "Beam240",
+              [
+                [
+                  "Motor",
+                  []
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "Beam240",
+          []
+        ],
+        [
+          "Motor",
+          []
+        ],
+        [
+          "Motor",
+          []
+        ],
+        [
+          "Motor",
+          []
+        ],
+        [
+          "Motor",
+          []
+        ]
+      ],
+      "paths": [
+        [
+          0,
+          1,
+          3,
+          7
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          8
+        ]
+      ],
+      "nu": 5,
+      "joints": 5
+    },
+    {
+      "maxGapMM": 0.0001701705437799047,
+      "maxRotationEntryError": 3.4591324415966795e-07,
+      "frames": 501,
+      "id": 467,
+      "branches": [
+        [
+          "Beam240",
+          [
+            [
+              "Beam240",
+              [
+                [
+                  "Motor",
+                  []
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "Beam240",
+          []
+        ],
+        [
+          "Motor",
+          []
+        ],
+        [
+          "Motor",
+          []
+        ],
+        [
+          "Motor",
+          []
+        ],
+        [
+          "Motor",
+          []
+        ]
+      ],
+      "paths": [
+        [
+          0,
+          1,
+          3,
+          7
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          8
+        ]
+      ],
+      "nu": 5,
+      "joints": 5
+    },
+    {
+      "maxGapMM": 0.00016755264631288503,
+      "maxRotationEntryError": 3.4682710453592946e-07,
+      "frames": 501,
+      "id": 493,
+      "branches": [
+        [
+          "Beam240",
+          [
+            [
+              "Beam240",
+              [
+                [
+                  "Motor",
+                  []
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "Beam240",
+          []
+        ],
+        [
+          "Motor",
+          []
+        ],
+        [
+          "Motor",
+          []
+        ],
+        [
+          "Motor",
+          []
+        ],
+        [
+          "Motor",
+          []
+        ]
+      ],
+      "paths": [
+        [
+          0,
+          1,
+          3,
+          7
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          8
+        ]
+      ],
+      "nu": 5,
+      "joints": 5
+    },
+    {
+      "maxGapMM": 0.00015637202928200155,
+      "maxRotationEntryError": 3.257900724751295e-07,
+      "frames": 501,
+      "id": 514,
+      "branches": [
+        [
+          "Beam240",
+          [
+            [
+              "Beam240",
+              [
+                [
+                  "Motor",
+                  []
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "Beam240",
+          []
+        ],
+        [
+          "Motor",
+          []
+        ],
+        [
+          "Motor",
+          []
+        ],
+        [
+          "Motor",
+          []
+        ],
+        [
+          "Motor",
+          []
+        ]
+      ],
+      "paths": [
+        [
+          0,
+          1,
+          3,
+          7
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          8
+        ]
+      ],
+      "nu": 5,
+      "joints": 5
+    },
+    {
+      "maxGapMM": 0.00014741401431983303,
+      "maxRotationEntryError": 3.474575960837889e-07,
+      "frames": 501,
+      "id": 575,
+      "branches": [
+        [
+          "Beam240",
+          [
+            [
+              "Beam240",
+              [
+                [
+                  "Motor",
+                  []
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "Beam240",
+          []
+        ],
+        [
+          "Motor",
+          []
+        ],
+        [
+          "Motor",
+          []
+        ],
+        [
+          "Motor",
+          []
+        ],
+        [
+          "Motor",
+          []
+        ]
+      ],
+      "paths": [
+        [
+          0,
+          1,
+          3,
+          7
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          8
+        ]
+      ],
+      "nu": 5,
+      "joints": 5
+    },
+    {
+      "maxGapMM": 0.0001672962586632276,
+      "maxRotationEntryError": 3.3439072405494485e-07,
+      "frames": 501,
+      "id": 580,
+      "branches": [
+        [
+          "Beam240",
+          [
+            [
+              "Beam240",
+              [
+                [
+                  "Motor",
+                  []
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "Beam240",
+          []
+        ],
+        [
+          "Motor",
+          []
+        ],
+        [
+          "Motor",
+          []
+        ],
+        [
+          "Motor",
+          []
+        ],
+        [
+          "Motor",
+          []
+        ]
+      ],
+      "paths": [
+        [
+          0,
+          1,
+          3,
+          7
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          8
+        ]
+      ],
+      "nu": 5,
+      "joints": 5
+    },
+    {
+      "maxGapMM": 0.00016585442154977092,
+      "maxRotationEntryError": 3.493940841647891e-07,
+      "frames": 501,
+      "id": 691,
+      "branches": [
+        [
+          "Beam240",
+          [
+            [
+              "Beam240",
+              [
+                [
+                  "Motor",
+                  []
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "Beam240",
+          []
+        ],
+        [
+          "Motor",
+          []
+        ],
+        [
+          "Motor",
+          []
+        ],
+        [
+          "Motor",
+          []
+        ],
+        [
+          "Motor",
+          []
+        ]
+      ],
+      "paths": [
+        [
+          0,
+          1,
+          3,
+          7
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          8
+        ]
+      ],
+      "nu": 5,
+      "joints": 5
+    },
+    {
+      "maxGapMM": 0.00016585442154977092,
+      "maxRotationEntryError": 3.493940841647891e-07,
+      "frames": 501,
+      "id": 705,
+      "branches": [
+        [
+          "Beam240",
+          [
+            [
+              "Beam240",
+              [
+                [
+                  "Motor",
+                  []
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "Beam240",
+          []
+        ],
+        [
+          "Motor",
+          []
+        ],
+        [
+          "Motor",
+          []
+        ],
+        [
+          "Motor",
+          []
+        ],
+        [
+          "Motor",
+          []
+        ]
+      ],
+      "paths": [
+        [
+          0,
+          1,
+          3,
+          7
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          8
+        ]
+      ],
+      "nu": 5,
+      "joints": 5
+    },
+    {
+      "maxGapMM": 0.0001667748662663805,
+      "maxRotationEntryError": 3.5774439866020913e-07,
+      "frames": 501,
+      "id": 747,
+      "branches": [
+        [
+          "Beam240",
+          [
+            [
+              "Beam240",
+              [
+                [
+                  "Motor",
+                  []
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "Beam240",
+          []
+        ],
+        [
+          "Motor",
+          []
+        ],
+        [
+          "Motor",
+          []
+        ],
+        [
+          "Motor",
+          []
+        ],
+        [
+          "Motor",
+          []
+        ]
+      ],
+      "paths": [
+        [
+          0,
+          1,
+          3,
+          7
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          8
+        ]
+      ],
+      "nu": 5,
+      "joints": 5
+    },
+    {
+      "maxGapMM": 0.0001581511493163716,
+      "maxRotationEntryError": 3.409238241713908e-07,
+      "frames": 501,
+      "id": 770,
+      "branches": [
+        [
+          "Beam240",
+          [
+            [
+              "Beam240",
+              [
+                [
+                  "Motor",
+                  []
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "Beam240",
+          []
+        ],
+        [
+          "Motor",
+          []
+        ],
+        [
+          "Motor",
+          []
+        ],
+        [
+          "Motor",
+          []
+        ],
+        [
+          "Motor",
+          []
+        ]
+      ],
+      "paths": [
+        [
+          0,
+          1,
+          3,
+          7
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          8
+        ]
+      ],
+      "nu": 5,
+      "joints": 5
+    },
+    {
+      "maxGapMM": 0.00016023701252033753,
+      "maxRotationEntryError": 3.610757215444238e-07,
+      "frames": 501,
+      "id": 820,
+      "branches": [
+        [
+          "Beam240",
+          [
+            [
+              "Beam240",
+              [
+                [
+                  "Motor",
+                  []
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "Beam240",
+          []
+        ],
+        [
+          "Motor",
+          []
+        ],
+        [
+          "Motor",
+          []
+        ],
+        [
+          "Motor",
+          []
+        ],
+        [
+          "Motor",
+          []
+        ]
+      ],
+      "paths": [
+        [
+          0,
+          1,
+          3,
+          7
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          8
+        ]
+      ],
+      "nu": 5,
+      "joints": 5
+    },
+    {
+      "maxGapMM": 0.0001647088419096875,
+      "maxRotationEntryError": 3.380263958185914e-07,
+      "frames": 501,
+      "id": 834,
+      "branches": [
+        [
+          "Beam240",
+          [
+            [
+              "Beam240",
+              [
+                [
+                  "Motor",
+                  []
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "Beam240",
+          []
+        ],
+        [
+          "Motor",
+          []
+        ],
+        [
+          "Motor",
+          []
+        ],
+        [
+          "Motor",
+          []
+        ],
+        [
+          "Motor",
+          []
+        ]
+      ],
+      "paths": [
+        [
+          0,
+          1,
+          3,
+          7
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          8
+        ]
+      ],
+      "nu": 5,
+      "joints": 5
+    },
+    {
+      "maxGapMM": 0.00015711252061041957,
+      "maxRotationEntryError": 3.464085998050592e-07,
+      "frames": 501,
+      "id": 865,
+      "branches": [
+        [
+          "Beam240",
+          [
+            [
+              "Beam240",
+              [
+                [
+                  "Motor",
+                  []
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "Beam240",
+          []
+        ],
+        [
+          "Motor",
+          []
+        ],
+        [
+          "Motor",
+          []
+        ],
+        [
+          "Motor",
+          []
+        ],
+        [
+          "Motor",
+          []
+        ]
+      ],
+      "paths": [
+        [
+          0,
+          1,
+          3,
+          7
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          8
+        ]
+      ],
+      "nu": 5,
+      "joints": 5
+    },
+    {
+      "maxGapMM": 0.00015711252061041957,
+      "maxRotationEntryError": 3.464085998050592e-07,
+      "frames": 501,
+      "id": 899,
+      "branches": [
+        [
+          "Beam240",
+          [
+            [
+              "Beam240",
+              [
+                [
+                  "Motor",
+                  []
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "Beam240",
+          []
+        ],
+        [
+          "Motor",
+          []
+        ],
+        [
+          "Motor",
+          []
+        ],
+        [
+          "Motor",
+          []
+        ],
+        [
+          "Motor",
+          []
+        ]
+      ],
+      "paths": [
+        [
+          0,
+          1,
+          3,
+          7
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          8
+        ]
+      ],
+      "nu": 5,
+      "joints": 5
+    },
+    {
+      "maxGapMM": 0.00016151342015254542,
+      "maxRotationEntryError": 3.4143139826525726e-07,
+      "frames": 501,
+      "id": 937,
+      "branches": [
+        [
+          "Beam240",
+          [
+            [
+              "Beam240",
+              [
+                [
+                  "Motor",
+                  []
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "Beam240",
+          []
+        ],
+        [
+          "Motor",
+          []
+        ],
+        [
+          "Motor",
+          []
+        ],
+        [
+          "Motor",
+          []
+        ],
+        [
+          "Motor",
+          []
+        ]
+      ],
+      "paths": [
+        [
+          0,
+          1,
+          3,
+          7
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          8
+        ]
+      ],
+      "nu": 5,
+      "joints": 5
+    },
+    {
+      "maxGapMM": 0.00014205750156538906,
+      "maxRotationEntryError": 3.8734352758584834e-07,
+      "frames": 502,
+      "id": 379,
+      "branches": [
+        [
+          "Servo",
+          []
+        ],
+        [
+          "Servo",
+          []
+        ],
+        [
+          "Motor",
+          [
+            [
+              "Flex",
+              []
+            ]
+          ]
+        ],
+        [
+          "Motor",
+          []
+        ]
+      ],
+      "paths": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          0,
+          5
+        ]
+      ],
+      "nu": 4,
+      "joints": 5
+    }
+  ],
+  "entries": [
+    {
+      "id": 14,
+      "generation": 1,
+      "number": 15,
+      "parent": null,
+      "mutations": [],
+      "clip": 0,
+      "changed": false,
+      "finishes": 0
+    },
+    {
+      "id": 39,
+      "generation": 2,
+      "number": 8,
+      "parent": 14,
+      "mutations": [
+        "deep"
+      ],
+      "clip": 1,
+      "changed": false,
+      "finishes": 0
+    },
+    {
+      "id": 95,
+      "generation": 3,
+      "number": 32,
+      "parent": 39,
+      "mutations": [
+        "taste[16]",
+        "threshold"
+      ],
+      "clip": 2,
+      "changed": true,
+      "finishes": 0
+    },
+    {
+      "id": 106,
+      "generation": 4,
+      "number": 11,
+      "parent": 95,
+      "mutations": [
+        "drive",
+        "affinity[12]",
+        "orient[3]"
+      ],
+      "clip": 3,
+      "changed": false,
+      "finishes": 0
+    },
+    {
+      "id": 131,
+      "generation": 5,
+      "number": 4,
+      "parent": 106,
+      "mutations": [
+        "drive",
+        "taste[22]",
+        "pace",
+        "amplitude",
+        "orient[2]"
+      ],
+      "clip": 4,
+      "changed": false,
+      "finishes": 0
+    },
+    {
+      "id": 180,
+      "generation": 6,
+      "number": 21,
+      "parent": 131,
+      "mutations": [
+        "steering",
+        "seed"
+      ],
+      "clip": 5,
+      "changed": true,
+      "finishes": 0
+    },
+    {
+      "id": 199,
+      "generation": 7,
+      "number": 8,
+      "parent": 180,
+      "mutations": [
+        "threshold",
+        "symmetry",
+        "taste[7]",
+        "sync"
+      ],
+      "clip": 6,
+      "changed": false,
+      "finishes": 0
+    },
+    {
+      "id": 224,
+      "generation": 8,
+      "number": 1,
+      "parent": 199,
+      "mutations": [],
+      "clip": 6,
+      "changed": false,
+      "finishes": 0
+    },
+    {
+      "id": 256,
+      "generation": 9,
+      "number": 1,
+      "parent": 224,
+      "mutations": [],
+      "clip": 6,
+      "changed": false,
+      "finishes": 0
+    },
+    {
+      "id": 319,
+      "generation": 10,
+      "number": 32,
+      "parent": 256,
+      "mutations": [
+        "taste[7]",
+        "seed"
+      ],
+      "clip": 7,
+      "changed": true,
+      "finishes": 0
+    },
+    {
+      "id": 321,
+      "generation": 11,
+      "number": 2,
+      "parent": 319,
+      "mutations": [
+        "sync"
+      ],
+      "clip": 8,
+      "changed": false,
+      "finishes": 0
+    },
+    {
+      "id": 366,
+      "generation": 12,
+      "number": 15,
+      "parent": 321,
+      "mutations": [
+        "variation",
+        "pace"
+      ],
+      "clip": 9,
+      "changed": false,
+      "finishes": 0
+    },
+    {
+      "id": 384,
+      "generation": 13,
+      "number": 1,
+      "parent": 366,
+      "mutations": [],
+      "clip": 9,
+      "changed": false,
+      "finishes": 0
+    },
+    {
+      "id": 416,
+      "generation": 14,
+      "number": 1,
+      "parent": 384,
+      "mutations": [],
+      "clip": 9,
+      "changed": false,
+      "finishes": 0
+    },
+    {
+      "id": 467,
+      "generation": 15,
+      "number": 20,
+      "parent": 416,
+      "mutations": [
+        "variation"
+      ],
+      "clip": 10,
+      "changed": false,
+      "finishes": 0
+    },
+    {
+      "id": 493,
+      "generation": 16,
+      "number": 14,
+      "parent": 467,
+      "mutations": [
+        "phase",
+        "steering",
+        "affinity[11]",
+        "pace",
+        "taste[30]"
+      ],
+      "clip": 11,
+      "changed": false,
+      "finishes": 0
+    },
+    {
+      "id": 514,
+      "generation": 17,
+      "number": 3,
+      "parent": 493,
+      "mutations": [
+        "steering",
+        "feedback",
+        "sync"
+      ],
+      "clip": 12,
+      "changed": false,
+      "finishes": 0
+    },
+    {
+      "id": 575,
+      "generation": 18,
+      "number": 32,
+      "parent": 514,
+      "mutations": [
+        "amplitude"
+      ],
+      "clip": 13,
+      "changed": false,
+      "finishes": 0
+    },
+    {
+      "id": 580,
+      "generation": 19,
+      "number": 5,
+      "parent": 575,
+      "mutations": [
+        "pace",
+        "amplitude"
+      ],
+      "clip": 14,
+      "changed": false,
+      "finishes": 0
+    },
+    {
+      "id": 608,
+      "generation": 20,
+      "number": 1,
+      "parent": 580,
+      "mutations": [],
+      "clip": 14,
+      "changed": false,
+      "finishes": 0
+    },
+    {
+      "id": 640,
+      "generation": 21,
+      "number": 1,
+      "parent": 608,
+      "mutations": [],
+      "clip": 14,
+      "changed": false,
+      "finishes": 0
+    },
+    {
+      "id": 691,
+      "generation": 22,
+      "number": 20,
+      "parent": 640,
+      "mutations": [
+        "amplitude",
+        "steering",
+        "variation",
+        "sync",
+        "amplitude"
+      ],
+      "clip": 15,
+      "changed": false,
+      "finishes": 0
+    },
+    {
+      "id": 705,
+      "generation": 23,
+      "number": 2,
+      "parent": 691,
+      "mutations": [
+        "lateral",
+        "taste[9]",
+        "lateral",
+        "threshold"
+      ],
+      "clip": 16,
+      "changed": false,
+      "finishes": 0
+    },
+    {
+      "id": 747,
+      "generation": 24,
+      "number": 12,
+      "parent": 705,
+      "mutations": [
+        "growth",
+        "variation",
+        "steering"
+      ],
+      "clip": 17,
+      "changed": false,
+      "finishes": 0
+    },
+    {
+      "id": 770,
+      "generation": 25,
+      "number": 3,
+      "parent": 747,
+      "mutations": [
+        "threshold",
+        "sync"
+      ],
+      "clip": 18,
+      "changed": false,
+      "finishes": 0
+    },
+    {
+      "id": 820,
+      "generation": 26,
+      "number": 21,
+      "parent": 770,
+      "mutations": [
+        "affinity[14]",
+        "amplitude"
+      ],
+      "clip": 19,
+      "changed": false,
+      "finishes": 0
+    },
+    {
+      "id": 834,
+      "generation": 27,
+      "number": 3,
+      "parent": 820,
+      "mutations": [
+        "longitudinal",
+        "steering",
+        "growth"
+      ],
+      "clip": 20,
+      "changed": false,
+      "finishes": 0
+    },
+    {
+      "id": 865,
+      "generation": 28,
+      "number": 2,
+      "parent": 834,
+      "mutations": [
+        "amplitude",
+        "drive"
+      ],
+      "clip": 21,
+      "changed": false,
+      "finishes": 0
+    },
+    {
+      "id": 899,
+      "generation": 29,
+      "number": 4,
+      "parent": 865,
+      "mutations": [
+        "longitudinal"
+      ],
+      "clip": 22,
+      "changed": false,
+      "finishes": 0
+    },
+    {
+      "id": 937,
+      "generation": 30,
+      "number": 10,
+      "parent": 899,
+      "mutations": [
+        "steering",
+        "pace"
+      ],
+      "clip": 23,
+      "changed": false,
+      "finishes": 0
+    },
+    {
+      "id": 379,
+      "generation": 12,
+      "number": 28,
+      "parent": 332,
+      "mutations": [
+        "threshold",
+        "threshold",
+        "phase",
+        "deep"
+      ],
+      "clip": 24,
+      "changed": false,
+      "finishes": 0
+    }
+  ]
+}

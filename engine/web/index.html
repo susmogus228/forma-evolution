@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#171b20">
+<title>FORMA · Эволюция механических существ</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header>
+<div class="brand"><i>///</i> FORMA</div>
+<div class="choices">
+<label>Трасса<select id="terrain" aria-label="Трасса"><option value="flat">Ровная</option><option value="ridges">Пороги</option><option value="slope">Подъём</option></select></label>
+<label>Покрытие<select id="surface" aria-label="Покрытие"><option value="concrete">Бетон</option><option value="ice">Лёд</option><option value="rubber">Резина</option></select></label>
+</div>
+<div class="commands" hidden id="commands">
+<button id="sessions" hidden>Серии</button>
+<button id="toggle" hidden>Пауза отбора</button>
+<button id="run" class="hot" disabled>Новый отбор</button>
+</div>
+</header>
+<main>
+<canvas id="scene" aria-label="Повтор испытания в MuJoCo. Для поворота камеры перетащите модель, для приближения используйте колесо мыши."></canvas>
+<div class="overlay top"><div><div class="tag" id="title">Загрузка опыта</div><strong id="headline"></strong><div class="tag" id="ice" hidden>На ледяном подъёме мало сцепления. Возможен откат.</div></div>
+<button id="info" disabled>Решения и затраты</button></div>
+<div id="progress" role="status" hidden></div>
+<div class="overlay bottom"><div class="action" id="action"></div><button id="camera" title="Вернуть камеру в исходное положение">Сбросить вид</button></div>
+<div id="notice" role="alert">Загружаю модели Blender и запись испытания…</div>
+</main>
+<footer>
+<div id="selection" hidden>
+<div id="phase" role="status"></div>
+<div id="trend" hidden><span id="trendText"></span><svg role="img" id="chart" viewBox="0 0 134 27"><polyline id="trace" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></div>
+<span id="rate"></span>
+<button id="follow" disabled>К лидеру</button>
+</div>
+<div class="stats">
+<div><small>Ядро и детали</small><b id="parts">0</b></div>
+<div><small>Энергия</small><b id="energy">560</b><span> / 560</span></div>
+<div><small id="distanceLabel">До финиша</small><b id="distance">—</b><span> м</span></div>
+<div><small>Время заезда</small><b id="clock">0,00</b><span> с</span></div>
+<div><small id="finishLabel">Финишировали</small><b id="finished">0</b><span id="population"> / 32</span></div>
+</div>
+<div class="transport"><button id="play" title="Воспроизведение заезда. Расчёт поколений продолжается независимо." class="hot" disabled>Пуск</button><input id="seek" aria-label="Положение в повторе" type="range" min="0" max="1" value="0" step=".001" disabled>
+<button id="speed" title="Скорость повтора">1×</button><button id="builder" hidden>Рост в пути</button></div>
+<div class="generations"><div id="label">Родословная</div>
+<form id="jump" hidden><input id="generation" type="number" min="1" step="1" required aria-label="Номер завершённого поколения"><button>Показать</button></form>
+<nav aria-label="Выбрать поколение предков победителя"></nav></div>
+</footer>
+<dialog id="report"><div class="modalHead"><strong id="reportTitle"></strong><button id="close">Закрыть</button></div><div id="detail"></div></dialog>
+<dialog id="saved" aria-labelledby="savedTitle"><div class="modalHead"><strong id="savedTitle">Сохранённые серии</strong><button id="back">Закрыть</button></div>
+<div id="runs"></div></dialog>
+<script src="three.min.js"></script>
+<script src="parts.js"></script>
+<script src="stage.js"></script>
+<script src="app.js"></script>
+</body></html>

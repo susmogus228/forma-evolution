@@ -1,0 +1,398 @@
+{
+  "Core": {
+    "base": true,
+    "outputs": 6,
+    "mass": 1.8,
+    "build": 20,
+    "material": 4,
+    "idle": 0.52,
+    "action": 0.2
+  },
+  "Beam120": {
+    "base": true,
+    "outputs": 1,
+    "mass": 0.14,
+    "build": 6,
+    "material": 1,
+    "idle": 0.02,
+    "action": 0
+  },
+  "Beam180": {
+    "base": true,
+    "outputs": 1,
+    "mass": 0.2,
+    "build": 8,
+    "material": 1.5,
+    "idle": 0.03,
+    "action": 0
+  },
+  "Beam240": {
+    "base": true,
+    "outputs": 1,
+    "mass": 0.27,
+    "build": 10,
+    "material": 2,
+    "idle": 0.04,
+    "action": 0
+  },
+  "Fork": {
+    "base": true,
+    "outputs": 2,
+    "mass": 0.36,
+    "build": 12,
+    "material": 2,
+    "idle": 0.05,
+    "action": 0
+  },
+  "Hinge": {
+    "base": true,
+    "outputs": 1,
+    "mass": 0.21,
+    "build": 8,
+    "material": 1.5,
+    "idle": 0.03,
+    "action": 0
+  },
+  "Servo": {
+    "base": true,
+    "outputs": 1,
+    "mass": 0.38,
+    "build": 17,
+    "material": 3,
+    "idle": 0.09,
+    "action": 1.6
+  },
+  "Slider": {
+    "base": true,
+    "outputs": 1,
+    "mass": 0.44,
+    "build": 18,
+    "material": 3,
+    "idle": 0.08,
+    "action": 1.8
+  },
+  "Spring": {
+    "base": true,
+    "outputs": 1,
+    "mass": 0.19,
+    "build": 8,
+    "material": 1,
+    "idle": 0.03,
+    "action": 0
+  },
+  "Contact": {
+    "base": true,
+    "outputs": 0,
+    "mass": 0.09,
+    "build": 5,
+    "material": 1,
+    "idle": 0.02,
+    "action": 0.04
+  },
+  "Range": {
+    "base": true,
+    "outputs": 0,
+    "mass": 0.15,
+    "build": 10,
+    "material": 1.5,
+    "idle": 0.04,
+    "action": 0.32
+  },
+  "Gyro": {
+    "base": true,
+    "outputs": 0,
+    "mass": 0.08,
+    "build": 7,
+    "material": 1,
+    "idle": 0.04,
+    "action": 0.12
+  },
+  "Compute": {
+    "base": true,
+    "outputs": 0,
+    "mass": 0.29,
+    "build": 15,
+    "material": 2,
+    "idle": 0.16,
+    "action": 0.54
+  },
+  "Battery": {
+    "base": true,
+    "outputs": 0,
+    "mass": 0.62,
+    "build": 15,
+    "material": 3,
+    "idle": 0.05,
+    "action": 0
+  },
+  "Frame": {
+    "base": false,
+    "outputs": 1,
+    "mass": 0.32,
+    "build": 10,
+    "material": 2,
+    "idle": 0.035,
+    "action": 0
+  },
+  "Panel": {
+    "base": false,
+    "outputs": 0,
+    "mass": 0.23,
+    "build": 7,
+    "material": 2,
+    "idle": 0.02,
+    "action": 0
+  },
+  "Armor": {
+    "base": false,
+    "outputs": 0,
+    "mass": 0.66,
+    "build": 15,
+    "material": 3,
+    "idle": 0.035,
+    "action": 0
+  },
+  "Flex": {
+    "base": false,
+    "outputs": 1,
+    "mass": 0.18,
+    "build": 8,
+    "material": 1,
+    "idle": 0.03,
+    "action": 0
+  },
+  "Motor": {
+    "base": false,
+    "outputs": 1,
+    "mass": 0.39,
+    "build": 18,
+    "material": 3,
+    "idle": 0.09,
+    "action": 1.5
+  },
+  "Damper": {
+    "base": false,
+    "outputs": 1,
+    "mass": 0.27,
+    "build": 10,
+    "material": 2,
+    "idle": 0.02,
+    "action": 0
+  },
+  "Tendon": {
+    "base": false,
+    "outputs": 1,
+    "mass": 0.14,
+    "build": 7,
+    "material": 1,
+    "idle": 0.02,
+    "action": 0
+  },
+  "Gripper": {
+    "base": false,
+    "outputs": 0,
+    "mass": 0.41,
+    "build": 16,
+    "material": 3,
+    "idle": 0.08,
+    "action": 1.2
+  },
+  "Wheel": {
+    "base": false,
+    "outputs": 0,
+    "mass": 0.33,
+    "build": 12,
+    "material": 2,
+    "idle": 0.04,
+    "action": 0
+  },
+  "Pressure": {
+    "base": false,
+    "outputs": 0,
+    "mass": 0.1,
+    "build": 7,
+    "material": 1,
+    "idle": 0.02,
+    "action": 0.08
+  },
+  "Encoder": {
+    "base": false,
+    "outputs": 1,
+    "mass": 0.07,
+    "build": 6,
+    "material": 1,
+    "idle": 0.025,
+    "action": 0.08
+  },
+  "Accel": {
+    "base": false,
+    "outputs": 0,
+    "mass": 0.07,
+    "build": 6,
+    "material": 1,
+    "idle": 0.03,
+    "action": 0.12
+  },
+  "Camera": {
+    "base": false,
+    "outputs": 0,
+    "mass": 0.22,
+    "build": 18,
+    "material": 2,
+    "idle": 0.11,
+    "action": 2.5
+  },
+  "Microphone": {
+    "base": false,
+    "outputs": 0,
+    "mass": 0.06,
+    "build": 5,
+    "material": 1,
+    "idle": 0.02,
+    "action": 0.1
+  },
+  "Thermal": {
+    "base": false,
+    "outputs": 0,
+    "mass": 0.08,
+    "build": 7,
+    "material": 1,
+    "idle": 0.03,
+    "action": 0.09
+  },
+  "Resource": {
+    "base": false,
+    "outputs": 0,
+    "mass": 0.13,
+    "build": 12,
+    "material": 2,
+    "idle": 0.06,
+    "action": 0.45
+  },
+  "Monitor": {
+    "base": false,
+    "outputs": 0,
+    "mass": 0.09,
+    "build": 7,
+    "material": 1,
+    "idle": 0.04,
+    "action": 0.16
+  },
+  "Memory": {
+    "base": false,
+    "outputs": 0,
+    "mass": 0.16,
+    "build": 10,
+    "material": 2,
+    "idle": 0.08,
+    "action": 0.15
+  },
+  "Solar": {
+    "base": false,
+    "outputs": 0,
+    "mass": 0.31,
+    "build": 14,
+    "material": 2,
+    "idle": 0.03,
+    "action": 0.03
+  },
+  "Generator": {
+    "base": false,
+    "outputs": 0,
+    "mass": 0.46,
+    "build": 19,
+    "material": 3,
+    "idle": 0.07,
+    "action": 0.1
+  },
+  "Regen": {
+    "base": false,
+    "outputs": 1,
+    "mass": 0.17,
+    "build": 12,
+    "material": 2,
+    "idle": 0.04,
+    "action": 0.08
+  },
+  "Radiator": {
+    "base": false,
+    "outputs": 0,
+    "mass": 0.24,
+    "build": 9,
+    "material": 2,
+    "idle": 0.025,
+    "action": 0
+  },
+  "Intake": {
+    "base": false,
+    "outputs": 0,
+    "mass": 0.23,
+    "build": 10,
+    "material": 2,
+    "idle": 0.05,
+    "action": 0.18
+  },
+  "PowerLink": {
+    "base": false,
+    "outputs": 1,
+    "mass": 0.11,
+    "build": 6,
+    "material": 1,
+    "idle": 0.03,
+    "action": 0
+  },
+  "Repair": {
+    "base": false,
+    "outputs": 0,
+    "mass": 0.34,
+    "build": 17,
+    "material": 3,
+    "idle": 0.08,
+    "action": 2
+  },
+  "Nursery": {
+    "base": false,
+    "outputs": 0,
+    "mass": 0.51,
+    "build": 24,
+    "material": 4,
+    "idle": 0.1,
+    "action": 1
+  },
+  "Storage": {
+    "base": false,
+    "outputs": 0,
+    "mass": 0.35,
+    "build": 12,
+    "material": 2,
+    "idle": 0.04,
+    "action": 0.09
+  },
+  "Recycler": {
+    "base": false,
+    "outputs": 0,
+    "mass": 0.4,
+    "build": 17,
+    "material": 3,
+    "idle": 0.08,
+    "action": 1.5
+  },
+  "Radio": {
+    "base": false,
+    "outputs": 0,
+    "mass": 0.12,
+    "build": 9,
+    "material": 1,
+    "idle": 0.04,
+    "action": 0.32
+  },
+  "Builder": {
+    "base": false,
+    "outputs": 0,
+    "mass": 0.38,
+    "build": 18,
+    "material": 3,
+    "idle": 0.09,
+    "action": 1.1
+  }
+}

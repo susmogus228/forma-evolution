@@ -1,0 +1,279 @@
+<mujoco model="Forma">
+  <compiler angle="radian" autolimits="true" />
+  <option timestep="0.0025" iterations="15" integrator="implicitfast" cone="elliptic" tolerance="1e-8" />
+  <worldbody>
+    <geom type="plane" euler="0 0 0" size="25 1.04 .04" priority="2" friction="0.055 .002 .00012" group="0" solref=".006 1" contype="2" conaffinity="1" />
+    <geom type="box" pos="1.9 0 0" size=".055 1.04 .035" priority="2" friction="0.055 .002 .00012" group="0" solref=".006 1" contype="2" conaffinity="1" />
+    <geom type="box" pos="2.38 0 0" size=".055 1.04 .035" priority="2" friction="0.055 .002 .00012" group="0" solref=".006 1" contype="2" conaffinity="1" />
+    <geom type="box" pos="2.86 0 0" size=".055 1.04 .035" priority="2" friction="0.055 .002 .00012" group="0" solref=".006 1" contype="2" conaffinity="1" />
+    <geom type="box" pos="3.34 0 0" size=".055 1.04 .035" priority="2" friction="0.055 .002 .00012" group="0" solref=".006 1" contype="2" conaffinity="1" />
+    <geom type="box" pos="3.82 0 0" size=".055 1.04 .035" priority="2" friction="0.055 .002 .00012" group="0" solref=".006 1" contype="2" conaffinity="1" />
+    <geom type="box" pos="4.3 0 0" size=".055 1.04 .035" priority="2" friction="0.055 .002 .00012" group="0" solref=".006 1" contype="2" conaffinity="1" />
+    <geom type="box" pos="4.779999999999999 0 0" size=".055 1.04 .035" priority="2" friction="0.055 .002 .00012" group="0" solref=".006 1" contype="2" conaffinity="1" />
+    <geom type="box" pos="5.26 0 0" size=".055 1.04 .035" priority="2" friction="0.055 .002 .00012" group="0" solref=".006 1" contype="2" conaffinity="1" />
+    <geom type="box" pos="5.74 0 0" size=".055 1.04 .035" priority="2" friction="0.055 .002 .00012" group="0" solref=".006 1" contype="2" conaffinity="1" />
+    <geom type="box" pos="6.220000000000001 0 0" size=".055 1.04 .035" priority="2" friction="0.055 .002 .00012" group="0" solref=".006 1" contype="2" conaffinity="1" />
+    <geom type="box" pos="6.699999999999999 0 0" size=".055 1.04 .035" priority="2" friction="0.055 .002 .00012" group="0" solref=".006 1" contype="2" conaffinity="1" />
+    <geom type="box" pos="7.18 0 0" size=".055 1.04 .035" priority="2" friction="0.055 .002 .00012" group="0" solref=".006 1" contype="2" conaffinity="1" />
+    <geom type="box" pos="7.66 0 0" size=".055 1.04 .035" priority="2" friction="0.055 .002 .00012" group="0" solref=".006 1" contype="2" conaffinity="1" />
+    <geom type="box" pos="8.14 0 0" size=".055 1.04 .035" priority="2" friction="0.055 .002 .00012" group="0" solref=".006 1" contype="2" conaffinity="1" />
+    <geom type="box" pos="8.62 0 0" size=".055 1.04 .035" priority="2" friction="0.055 .002 .00012" group="0" solref=".006 1" contype="2" conaffinity="1" />
+    <geom type="box" pos="9.1 0 0" size=".055 1.04 .035" priority="2" friction="0.055 .002 .00012" group="0" solref=".006 1" contype="2" conaffinity="1" />
+    <geom type="box" pos="9.58 0 0" size=".055 1.04 .035" priority="2" friction="0.055 .002 .00012" group="0" solref=".006 1" contype="2" conaffinity="1" />
+    <geom type="box" pos="10.06 0 0" size=".055 1.04 .035" priority="2" friction="0.055 .002 .00012" group="0" solref=".006 1" contype="2" conaffinity="1" />
+    <geom type="box" pos="10.540000000000001 0 0" size=".055 1.04 .035" priority="2" friction="0.055 .002 .00012" group="0" solref=".006 1" contype="2" conaffinity="1" />
+    <geom type="box" pos="11.02 0 0" size=".055 1.04 .035" priority="2" friction="0.055 .002 .00012" group="0" solref=".006 1" contype="2" conaffinity="1" />
+    <geom type="box" pos="11.5 0 0" size=".055 1.04 .035" priority="2" friction="0.055 .002 .00012" group="0" solref=".006 1" contype="2" conaffinity="1" />
+    <geom type="box" pos="11.98 0 0" size=".055 1.04 .035" priority="2" friction="0.055 .002 .00012" group="0" solref=".006 1" contype="2" conaffinity="1" />
+    <geom type="box" pos="12.459999999999999 0 0" size=".055 1.04 .035" priority="2" friction="0.055 .002 .00012" group="0" solref=".006 1" contype="2" conaffinity="1" />
+    <geom type="box" pos="12.94 0 0" size=".055 1.04 .035" priority="2" friction="0.055 .002 .00012" group="0" solref=".006 1" contype="2" conaffinity="1" />
+    <geom type="box" pos="13.42 0 0" size=".055 1.04 .035" priority="2" friction="0.055 .002 .00012" group="0" solref=".006 1" contype="2" conaffinity="1" />
+    <geom type="box" pos="13.9 0 0" size=".055 1.04 .035" priority="2" friction="0.055 .002 .00012" group="0" solref=".006 1" contype="2" conaffinity="1" />
+    <geom type="box" pos="14.38 0 0" size=".055 1.04 .035" priority="2" friction="0.055 .002 .00012" group="0" solref=".006 1" contype="2" conaffinity="1" />
+    <geom type="box" pos="14.86 0 0" size=".055 1.04 .035" priority="2" friction="0.055 .002 .00012" group="0" solref=".006 1" contype="2" conaffinity="1" />
+    <geom type="box" pos="15.34 0 0" size=".055 1.04 .035" priority="2" friction="0.055 .002 .00012" group="0" solref=".006 1" contype="2" conaffinity="1" />
+    <geom type="box" pos="15.82 0 0" size=".055 1.04 .035" priority="2" friction="0.055 .002 .00012" group="0" solref=".006 1" contype="2" conaffinity="1" />
+    <geom type="box" pos="16.299999999999997 0 0" size=".055 1.04 .035" priority="2" friction="0.055 .002 .00012" group="0" solref=".006 1" contype="2" conaffinity="1" />
+    <geom type="box" pos="16.779999999999998 0 0" size=".055 1.04 .035" priority="2" friction="0.055 .002 .00012" group="0" solref=".006 1" contype="2" conaffinity="1" />
+    <geom type="box" pos="17.259999999999998 0 0" size=".055 1.04 .035" priority="2" friction="0.055 .002 .00012" group="0" solref=".006 1" contype="2" conaffinity="1" />
+    <geom type="box" pos="17.74 0 0" size=".055 1.04 .035" priority="2" friction="0.055 .002 .00012" group="0" solref=".006 1" contype="2" conaffinity="1" />
+    <geom type="box" pos="18.22 0 0" size=".055 1.04 .035" priority="2" friction="0.055 .002 .00012" group="0" solref=".006 1" contype="2" conaffinity="1" />
+    <geom type="box" pos="18.7 0 0" size=".055 1.04 .035" priority="2" friction="0.055 .002 .00012" group="0" solref=".006 1" contype="2" conaffinity="1" />
+    <geom type="box" pos="19.18 0 0" size=".055 1.04 .035" priority="2" friction="0.055 .002 .00012" group="0" solref=".006 1" contype="2" conaffinity="1" />
+    <geom type="box" pos="19.659999999999997 0 0" size=".055 1.04 .035" priority="2" friction="0.055 .002 .00012" group="0" solref=".006 1" contype="2" conaffinity="1" />
+    <geom type="box" pos="20.139999999999997 0 0" size=".055 1.04 .035" priority="2" friction="0.055 .002 .00012" group="0" solref=".006 1" contype="2" conaffinity="1" />
+    <geom type="box" pos="20.619999999999997 0 0" size=".055 1.04 .035" priority="2" friction="0.055 .002 .00012" group="0" solref=".006 1" contype="2" conaffinity="1" />
+    <geom type="box" pos="21.099999999999998 0 0" size=".055 1.04 .035" priority="2" friction="0.055 .002 .00012" group="0" solref=".006 1" contype="2" conaffinity="1" />
+    <geom type="box" pos="21.58 0 0" size=".055 1.04 .035" priority="2" friction="0.055 .002 .00012" group="0" solref=".006 1" contype="2" conaffinity="1" />
+    <body name="m0_0" pos="0.0 0.0 0.9873207932171709" quat="1.0 0.0 -0.0 0.0">
+      <freejoint name="root" />
+      <geom type="sphere" size=".048" mass="4.859999999999998" group="5" contype="0" conaffinity="0" rgba="0 0 0 0" />
+      <geom type="box" pos="0 0 0" size="0.1315 0.0995 0.075" mass="1.7532724064419445" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+      <geom type="cylinder" pos="-0.13775 0 0" size="0.03 0.00625" quat="0.707106781187 0 0.707106781187 0" mass="0.007893174587509377" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+      <geom type="cylinder" pos="0 -0.10575 0" size="0.03 0.00625" quat="0.707106781187 0.707106781187 0 0" mass="0.007893174587509377" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+      <geom type="cylinder" pos="0 0 -0.081" size="0.03 0.006" mass="0.007577447604009003" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+      <geom type="cylinder" pos="0.13775 0 0" size="0.03 0.00625" quat="0.707106781187 0 0.707106781187 0" mass="0.007893174587509377" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+      <geom type="cylinder" pos="0 0.10575 0" size="0.03 0.00625" quat="0.707106781187 0.707106781187 0 0" mass="0.007893174587509377" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+      <geom type="cylinder" pos="0 0 0.081" size="0.03 0.006" mass="0.007577447604009003" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+      <body name="m1_0" pos="-7.4505805969e-09 -0.11199998856 0" quat="0.50000004123 0.49999995877 0.50000000348 -0.49999999652">
+        <geom type="cylinder" pos="0 0 0.0185" size="0.03 0.0185" mass="0.034529664977112566" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+        <geom type="cylinder" pos="0 0 0.042" size="0.032 0.005" mass="0.010618131212181163" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+        <geom type="cylinder" pos="0 0 0.085" size="0.0285 0.038" mass="0.06401053299405814" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+        <body name="m1_1">
+          <joint name="j1_1" type="slide" axis="0 0 1" pos="0 -0 0.168" damping="6" armature=".002" range="-.010 .028" stiffness="800" />
+          <geom type="cylinder" pos="0 0 0.1245" size="0.0285 0.0295" mass="0.049692387455913554" group="1" solref=".006 1" conaffinity="3" rgba=".88 .59 .28 1" />
+          <geom type="cylinder" pos="0 0 0.159" size="0.032 0.005" mass="0.010618131212181163" group="1" solref=".006 1" conaffinity="3" rgba=".88 .59 .28 1" />
+          <geom type="cylinder" pos="0 0 0.175" size="0.03 0.011" mass="0.020531152148553413" group="1" solref=".006 1" conaffinity="3" rgba=".88 .59 .28 1" />
+          <body name="m6_0" pos="1.0207259038e-08 -4.6303147982e-09 0.18600001931" quat="0.70710678119 6.9994851101e-16 5.9595109311e-15 0.70710678119">
+            <geom type="cylinder" pos="0 0 0.008" size="0.03 0.008" mass="0.013380976542078633" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+            <geom type="box" pos="0 0 0.12" size="0.028 0.0353 0.104" mass="0.24323804691584278" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+            <geom type="cylinder" pos="0 0 0.232" size="0.03 0.008" mass="0.013380976542078633" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+            <body name="m13_0" pos="2.3309931763e-09 -6.4178394155e-08 0.24000003934" quat="2.8895480767e-17 1.9427155925e-15 0 1">
+              <geom type="cylinder" pos="0 0 0.008" size="0.03 0.008" mass="0.014745268789781357" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+              <geom type="box" pos="0 0 0.06" size="0.028 0.0344 0.044" mass="0.11050946242043731" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+              <geom type="cylinder" pos="0 0 0.112" size="0.03 0.008" mass="0.014745268789781357" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+              <body name="m14_0" pos="-8.5063889266e-10 -1.2024331753e-08 0.12000000477" quat="2.8895480767e-17 1.9427155925e-15 0 1">
+                <geom type="cylinder" pos="0 0 0.0105" size="0.03 0.0105" mass="0.03617491166077739" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+                <geom type="cylinder" pos="0 0 0.053" size="0.048 0.032" mass="0.2822332155477032" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+                <body name="m14_1">
+                  <joint name="j14_1" type="hinge" axis="0 -0 1" pos="-0 -0 0.086" damping=".007" armature=".00035" />
+                  <geom type="cylinder" pos="0 0 0.0905" size="0.042 0.0055" mass="0.03713957597173145" group="1" solref=".006 1" conaffinity="3" rgba=".88 .59 .28 1" />
+                  <geom type="cylinder" pos="0 0 0.106" size="0.03 0.01" mass="0.03445229681978799" group="1" solref=".006 1" conaffinity="3" rgba=".88 .59 .28 1" />
+                  <body name="m15_0" pos="-6.9849193096e-10 -1.8626451492e-09 0.11600001156" quat="1 -8.3009388554e-11 9.4880100946e-10 1.629814457e-09">
+                    <geom type="cylinder" pos="0 0 0.0185" size="0.03 0.0185" mass="0.034529664977112566" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+                    <geom type="cylinder" pos="0 0 0.042" size="0.032 0.005" mass="0.010618131212181163" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+                    <geom type="cylinder" pos="0 0 0.085" size="0.0285 0.038" mass="0.06401053299405814" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+                    <body name="m15_1">
+                      <joint name="j15_1" type="slide" axis="0 0 1" pos="0 -0 0.168" damping="6" armature=".002" range="-.010 .028" stiffness="800" />
+                      <geom type="cylinder" pos="0 0 0.1245" size="0.0285 0.0295" mass="0.049692387455913554" group="1" solref=".006 1" conaffinity="3" rgba=".88 .59 .28 1" />
+                      <geom type="cylinder" pos="0 0 0.159" size="0.032 0.005" mass="0.010618131212181163" group="1" solref=".006 1" conaffinity="3" rgba=".88 .59 .28 1" />
+                      <geom type="cylinder" pos="0 0 0.175" size="0.03 0.011" mass="0.020531152148553413" group="1" solref=".006 1" conaffinity="3" rgba=".88 .59 .28 1" />
+                      <body name="m16_0" pos="1.0207259038e-08 -4.6303147982e-09 0.18600001931" quat="1 -5.2939552893e-23 3.7190722004e-15 3.2336749456e-17">
+                        <geom type="cylinder" pos="0 0 0.0185" size="0.03 0.0185" mass="0.034529664977112566" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+                        <geom type="cylinder" pos="0 0 0.042" size="0.032 0.005" mass="0.010618131212181163" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+                        <geom type="cylinder" pos="0 0 0.085" size="0.0285 0.038" mass="0.06401053299405814" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+                        <body name="m16_1">
+                          <joint name="j16_1" type="slide" axis="0 0 1" pos="0 -0 0.168" damping="6" armature=".002" range="-.010 .028" stiffness="800" />
+                          <geom type="cylinder" pos="0 0 0.1245" size="0.0285 0.0295" mass="0.049692387455913554" group="1" solref=".006 1" conaffinity="3" rgba=".88 .59 .28 1" />
+                          <geom type="cylinder" pos="0 0 0.159" size="0.032 0.005" mass="0.010618131212181163" group="1" solref=".006 1" conaffinity="3" rgba=".88 .59 .28 1" />
+                          <geom type="cylinder" pos="0 0 0.175" size="0.03 0.011" mass="0.020531152148553413" group="1" solref=".006 1" conaffinity="3" rgba=".88 .59 .28 1" />
+                        </body>
+                      </body>
+                    </body>
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+      <body name="m2_0" pos="-0.1440000087 2.9802322388e-08 0" quat="-0.49999998162 -0.50000000348 0.50000001838 0.49999999652">
+        <joint name="j2_0" type="hinge" axis="0 0 1" pos="0 0 .048" damping=".004" armature=".00015" />
+        <geom type="cylinder" pos="0 0 0.0115" size="0.03 0.0115" mass="0.01585853379950133" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+        <geom type="cylinder" pos="0 0 0.048" size="0.09 0.025" mass="0.3102756612945913" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+        <geom type="cylinder" pos="0 0 0.076" size="0.029 0.003" mass="0.0038658049059074264" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+      </body>
+      <body name="m3_0" pos="-5.9604644775e-08 0.11200004816 0" quat="0.50000001887 -0.49999998113 0.49999998113 0.50000001887">
+        <geom type="cylinder" pos="0 0 0.0185" size="0.03 0.0185" mass="0.034529664977112566" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+        <geom type="cylinder" pos="0 0 0.042" size="0.032 0.005" mass="0.010618131212181163" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+        <geom type="cylinder" pos="0 0 0.085" size="0.0285 0.038" mass="0.06401053299405814" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+        <body name="m3_1">
+          <joint name="j3_1" type="slide" axis="0 0 1" pos="0 -0 0.168" damping="6" armature=".002" range="-.010 .028" stiffness="800" />
+          <geom type="cylinder" pos="0 0 0.1245" size="0.0285 0.0295" mass="0.049692387455913554" group="1" solref=".006 1" conaffinity="3" rgba=".88 .59 .28 1" />
+          <geom type="cylinder" pos="0 0 0.159" size="0.032 0.005" mass="0.010618131212181163" group="1" solref=".006 1" conaffinity="3" rgba=".88 .59 .28 1" />
+          <geom type="cylinder" pos="0 0 0.175" size="0.03 0.011" mass="0.020531152148553413" group="1" solref=".006 1" conaffinity="3" rgba=".88 .59 .28 1" />
+          <body name="m4_0" pos="1.0207259038e-08 -4.6303147982e-09 0.18600001931" quat="1 -5.2939552893e-23 3.7190722004e-15 3.2336749456e-17">
+            <geom type="cylinder" pos="0 0 0.0105" size="0.03 0.0105" mass="0.03617491166077739" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+            <geom type="cylinder" pos="0 0 0.053" size="0.048 0.032" mass="0.2822332155477032" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+            <body name="m4_1">
+              <joint name="j4_1" type="hinge" axis="0 -0 1" pos="-0 -0 0.086" damping=".007" armature=".00035" />
+              <geom type="cylinder" pos="0 0 0.0905" size="0.042 0.0055" mass="0.03713957597173145" group="1" solref=".006 1" conaffinity="3" rgba=".88 .59 .28 1" />
+              <geom type="cylinder" pos="0 0 0.106" size="0.03 0.01" mass="0.03445229681978799" group="1" solref=".006 1" conaffinity="3" rgba=".88 .59 .28 1" />
+              <body name="m7_0" pos="-6.9849193096e-10 -1.8626451492e-09 0.11600001156" quat="1 -8.3009388554e-11 9.4880100946e-10 1.629814457e-09">
+                <geom type="cylinder" pos="0 0 0.0185" size="0.03 0.0185" mass="0.034529664977112566" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+                <geom type="cylinder" pos="0 0 0.042" size="0.032 0.005" mass="0.010618131212181163" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+                <geom type="cylinder" pos="0 0 0.085" size="0.0285 0.038" mass="0.06401053299405814" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+                <body name="m7_1">
+                  <joint name="j7_1" type="slide" axis="0 0 1" pos="0 -0 0.168" damping="6" armature=".002" range="-.010 .028" stiffness="800" />
+                  <geom type="cylinder" pos="0 0 0.1245" size="0.0285 0.0295" mass="0.049692387455913554" group="1" solref=".006 1" conaffinity="3" rgba=".88 .59 .28 1" />
+                  <geom type="cylinder" pos="0 0 0.159" size="0.032 0.005" mass="0.010618131212181163" group="1" solref=".006 1" conaffinity="3" rgba=".88 .59 .28 1" />
+                  <geom type="cylinder" pos="0 0 0.175" size="0.03 0.011" mass="0.020531152148553413" group="1" solref=".006 1" conaffinity="3" rgba=".88 .59 .28 1" />
+                  <body name="m8_0" pos="1.0207259038e-08 -4.6303147982e-09 0.18600001931" quat="1 -5.2939552893e-23 3.7190722004e-15 3.2336749456e-17">
+                    <geom type="cylinder" pos="0 0 0.0105" size="0.03 0.0105" mass="0.03617491166077739" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+                    <geom type="cylinder" pos="0 0 0.053" size="0.048 0.032" mass="0.2822332155477032" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+                    <body name="m8_1">
+                      <joint name="j8_1" type="hinge" axis="0 -0 1" pos="-0 -0 0.086" damping=".007" armature=".00035" />
+                      <geom type="cylinder" pos="0 0 0.0905" size="0.042 0.0055" mass="0.03713957597173145" group="1" solref=".006 1" conaffinity="3" rgba=".88 .59 .28 1" />
+                      <geom type="cylinder" pos="0 0 0.106" size="0.03 0.01" mass="0.03445229681978799" group="1" solref=".006 1" conaffinity="3" rgba=".88 .59 .28 1" />
+                      <body name="m9_0" pos="-6.9849193096e-10 -1.8626451492e-09 0.11600001156" quat="0.70710680111 1.1996959756e-09 2.4718278899e-11 0.70710676127">
+                        <geom type="cylinder" pos="0 0 0.011" size="0.03 0.011" mass="0.03431383595884574" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+                        <geom type="box" pos="0 0 0.0375" size="0.039 0.0225 0.0155" mass="0.060023735278521125" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+                        <geom type="cylinder" pos="0 0 0.081" size="0.035 0.048" quat="0.707106781187 0 0.707106781187 0" mass="0.2038033893313263" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+                        <geom type="cylinder" pos="0 0 0.081" size="0.011 0.055" quat="0.707106781187 0 0.707106781187 0" mass="0.023066523061224087" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+                        <body name="m9_1">
+                          <joint name="j9_1" type="hinge" axis="1 0 0" pos="0 -0 0.0810001" damping=".035" armature=".00035" range="-1.309 1.309" />
+                          <geom type="box" pos="0 0 0.1275" size="0.0215 0.019 0.0205" mass="0.03695643894172636" group="1" solref=".006 1" conaffinity="3" rgba=".88 .59 .28 1" />
+                          <geom type="cylinder" pos="0 0 0.155" size="0.03 0.007" mass="0.02183607742835638" group="1" solref=".006 1" conaffinity="3" rgba=".88 .59 .28 1" />
+                          <body name="m11_0" pos="9.4795531425e-09 -1.2731382171e-08 0.16200019419" quat="-3.5287442176e-16 1.7884702164e-15 0 1">
+                            <geom type="cylinder" pos="0 0 0.0095" size="0.03 0.0095" mass="0.04307493249379683" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+                            <geom type="box" pos="0 0 0.027" size="0.0345 0.047 0.008" mass="0.08321000524964159" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+                            <geom type="box" pos="0 0 0.189" size="0.0345 0.047 0.008" mass="0.08321000524964159" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+                            <geom type="cylinder" pos="0 0 0.2065" size="0.03 0.0095" mass="0.04307493249379683" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+                            <geom type="box" pos="-0.022 -0.037 0.108" size="0.006 0.006 0.073" mass="0.016857531128280766" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+                            <geom type="box" pos="-0.022 0.037 0.108" size="0.006 0.006 0.073" mass="0.016857531128280766" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+                            <geom type="box" pos="0.022 -0.037 0.108" size="0.006 0.006 0.073" mass="0.016857531128280766" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+                            <geom type="box" pos="0.022 0.037 0.108" size="0.006 0.006 0.073" mass="0.016857531128280766" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+                          </body>
+                        </body>
+                      </body>
+                    </body>
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+      <body name="m5_0" pos="0.1439999789 0 0" quat="0.70710676573 -6.4946705637e-17 0.70710679664 -3.789652014e-16">
+        <joint name="j5_0" type="hinge" axis="0 0 1" pos="0 0 .048" damping=".004" armature=".00015" />
+        <geom type="cylinder" pos="0 0 0.0115" size="0.03 0.0115" mass="0.01585853379950133" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+        <geom type="cylinder" pos="0 0 0.048" size="0.09 0.025" mass="0.3102756612945913" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+        <geom type="cylinder" pos="0 0 0.076" size="0.029 0.003" mass="0.0038658049059074264" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+      </body>
+      <body name="m10_0" pos="-2.9802322388e-08 1.4901161194e-08 -0.087000004947" quat="5.3385077949e-08 0.70710678119 -0.70710678119 5.3385077949e-08">
+        <geom type="cylinder" pos="0 0 0.008" size="0.03 0.008" mass="0.014745268789781357" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+        <geom type="box" pos="0 0 0.06" size="0.028 0.0344 0.044" mass="0.11050946242043731" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+        <geom type="cylinder" pos="0 0 0.112" size="0.03 0.008" mass="0.014745268789781357" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+        <body name="m17_0" pos="-8.5063889266e-10 -1.2024331753e-08 0.12000000477" quat="0.70710678119 6.9994859445e-16 3.4473633333e-15 0.70710678119">
+          <geom type="cylinder" pos="0 0 0.0185" size="0.03 0.0185" mass="0.034529664977112566" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+          <geom type="cylinder" pos="0 0 0.042" size="0.032 0.005" mass="0.010618131212181163" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+          <geom type="cylinder" pos="0 0 0.085" size="0.0285 0.038" mass="0.06401053299405814" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+          <body name="m17_1">
+            <joint name="j17_1" type="slide" axis="0 0 1" pos="0 -0 0.168" damping="6" armature=".002" range="-.010 .028" stiffness="800" />
+            <geom type="cylinder" pos="0 0 0.1245" size="0.0285 0.0295" mass="0.049692387455913554" group="1" solref=".006 1" conaffinity="3" rgba=".88 .59 .28 1" />
+            <geom type="cylinder" pos="0 0 0.159" size="0.032 0.005" mass="0.010618131212181163" group="1" solref=".006 1" conaffinity="3" rgba=".88 .59 .28 1" />
+            <geom type="cylinder" pos="0 0 0.175" size="0.03 0.011" mass="0.020531152148553413" group="1" solref=".006 1" conaffinity="3" rgba=".88 .59 .28 1" />
+            <body name="m18_0" pos="1.0207259038e-08 -4.6303147982e-09 0.18600001931" quat="1 -5.2939552893e-23 3.7190722004e-15 3.2336749456e-17">
+              <geom type="cylinder" pos="0 0 0.024" size="0.03 0.024" mass="0.03990645234599839" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+              <geom type="cylinder" pos="0 0 0.054" size="0.033 0.0375" quat="0.707106781187 0.707106781187 0 0" mass="0.0754481364666532" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+              <geom type="box" pos="-0.04171930009 0 0.08871930009" size="0.0275 0.029 0.059" quat="0.923879532511 0 -0.382683432365 0" mass="0.11068332365942467" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+              <geom type="cylinder" pos="-0.0883883476483 0 0.135388347648" size="0.03 0.007" quat="0.923879532511 0 -0.382683432365 0" mass="0.01163938193424953" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+              <geom type="box" pos="0.04171930009 0 0.08871930009" size="0.0275 0.029 0.059" quat="0.923879532511 0 0.382683432365 0" mass="0.11068332365942467" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+              <geom type="cylinder" pos="0.0883883476483 0 0.135388347648" size="0.03 0.007" quat="0.923879532511 0 0.382683432365 0" mass="0.01163938193424953" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+              <body name="m20_0" pos="-0.093338139355 3.9622491954e-09 0.14033815265" quat="0.65328147533 -0.27059806723 -0.27059806723 0.65328147533">
+                <geom type="cylinder" pos="0 0 0.008" size="0.03 0.008" mass="0.013380976542078633" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+                <geom type="box" pos="0 0 0.12" size="0.028 0.0353 0.104" mass="0.24323804691584278" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+                <geom type="cylinder" pos="0 0 0.232" size="0.03 0.008" mass="0.013380976542078633" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+                <body name="m21_0" pos="2.3309931763e-09 -6.4178394155e-08 0.24000003934" quat="0.70710678119 6.9994859445e-16 3.4473633333e-15 0.70710678119">
+                  <geom type="cylinder" pos="0 0 0.0185" size="0.03 0.0185" mass="0.034529664977112566" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+                  <geom type="cylinder" pos="0 0 0.042" size="0.032 0.005" mass="0.010618131212181163" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+                  <geom type="cylinder" pos="0 0 0.085" size="0.0285 0.038" mass="0.06401053299405814" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+                  <body name="m21_1">
+                    <joint name="j21_1" type="slide" axis="0 0 1" pos="0 -0 0.168" damping="6" armature=".002" range="-.010 .028" stiffness="800" />
+                    <geom type="cylinder" pos="0 0 0.1245" size="0.0285 0.0295" mass="0.049692387455913554" group="1" solref=".006 1" conaffinity="3" rgba=".88 .59 .28 1" />
+                    <geom type="cylinder" pos="0 0 0.159" size="0.032 0.005" mass="0.010618131212181163" group="1" solref=".006 1" conaffinity="3" rgba=".88 .59 .28 1" />
+                    <geom type="cylinder" pos="0 0 0.175" size="0.03 0.011" mass="0.020531152148553413" group="1" solref=".006 1" conaffinity="3" rgba=".88 .59 .28 1" />
+                    <body name="m22_0" pos="1.0207259038e-08 -4.6303147982e-09 0.18600001931" quat="0.70710678119 6.9994851101e-16 4.5596137593e-15 -0.70710678119">
+                      <geom type="cylinder" pos="0 0 0.0185" size="0.03 0.0185" mass="0.034529664977112566" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+                      <geom type="cylinder" pos="0 0 0.042" size="0.032 0.005" mass="0.010618131212181163" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+                      <geom type="cylinder" pos="0 0 0.085" size="0.0285 0.038" mass="0.06401053299405814" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+                      <body name="m22_1">
+                        <joint name="j22_1" type="slide" axis="0 0 1" pos="0 -0 0.168" damping="6" armature=".002" range="-.010 .028" stiffness="800" />
+                        <geom type="cylinder" pos="0 0 0.1245" size="0.0285 0.0295" mass="0.049692387455913554" group="1" solref=".006 1" conaffinity="3" rgba=".88 .59 .28 1" />
+                        <geom type="cylinder" pos="0 0 0.159" size="0.032 0.005" mass="0.010618131212181163" group="1" solref=".006 1" conaffinity="3" rgba=".88 .59 .28 1" />
+                        <geom type="cylinder" pos="0 0 0.175" size="0.03 0.011" mass="0.020531152148553413" group="1" solref=".006 1" conaffinity="3" rgba=".88 .59 .28 1" />
+                      </body>
+                    </body>
+                  </body>
+                </body>
+              </body>
+              <body name="m23_0" pos="0.093338102102 9.5974783676e-10 0.14033813775" quat="0.92387953859 -2.2832237621e-15 0.38268341769 -2.4033934338e-15">
+                <geom type="cylinder" pos="0 0 0.0185" size="0.03 0.0185" mass="0.034529664977112566" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+                <geom type="cylinder" pos="0 0 0.042" size="0.032 0.005" mass="0.010618131212181163" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+                <geom type="cylinder" pos="0 0 0.085" size="0.0285 0.038" mass="0.06401053299405814" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+                <body name="m23_1">
+                  <joint name="j23_1" type="slide" axis="0 0 1" pos="0 -0 0.168" damping="6" armature=".002" range="-.010 .028" stiffness="800" />
+                  <geom type="cylinder" pos="0 0 0.1245" size="0.0285 0.0295" mass="0.049692387455913554" group="1" solref=".006 1" conaffinity="3" rgba=".88 .59 .28 1" />
+                  <geom type="cylinder" pos="0 0 0.159" size="0.032 0.005" mass="0.010618131212181163" group="1" solref=".006 1" conaffinity="3" rgba=".88 .59 .28 1" />
+                  <geom type="cylinder" pos="0 0 0.175" size="0.03 0.011" mass="0.020531152148553413" group="1" solref=".006 1" conaffinity="3" rgba=".88 .59 .28 1" />
+                  <body name="m24_0" pos="1.0207259038e-08 -4.6303147982e-09 0.18600001931" quat="2.8895590501e-17 3.7190722004e-15 5.2939552893e-23 1">
+                    <geom type="cylinder" pos="0 0 0.0105" size="0.03 0.0105" mass="0.03617491166077739" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+                    <geom type="cylinder" pos="0 0 0.053" size="0.048 0.032" mass="0.2822332155477032" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+                    <body name="m24_1">
+                      <joint name="j24_1" type="hinge" axis="0 -0 1" pos="-0 -0 0.086" damping=".007" armature=".00035" />
+                      <geom type="cylinder" pos="0 0 0.0905" size="0.042 0.0055" mass="0.03713957597173145" group="1" solref=".006 1" conaffinity="3" rgba=".88 .59 .28 1" />
+                      <geom type="cylinder" pos="0 0 0.106" size="0.03 0.01" mass="0.03445229681978799" group="1" solref=".006 1" conaffinity="3" rgba=".88 .59 .28 1" />
+                    </body>
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+      <body name="m12_0" pos="-2.9802322388e-08 1.4901161194e-08 0.087000004947" quat="0.70710678119 0 0 -0.70710678119">
+        <geom type="cylinder" pos="0 0 0.008" size="0.03 0.008" mass="0.014745268789781357" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+        <geom type="box" pos="0 0 0.06" size="0.028 0.0344 0.044" mass="0.11050946242043731" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+        <geom type="cylinder" pos="0 0 0.112" size="0.03 0.008" mass="0.014745268789781357" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+        <body name="m19_0" pos="-8.5063889266e-10 -1.2024331753e-08 0.12000000477" quat="0.70710678119 6.9994859445e-16 2.0474661444e-15 -0.70710678119">
+          <geom type="cylinder" pos="0 0 0.0185" size="0.03 0.0185" mass="0.034529664977112566" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+          <geom type="cylinder" pos="0 0 0.042" size="0.032 0.005" mass="0.010618131212181163" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+          <geom type="cylinder" pos="0 0 0.085" size="0.0285 0.038" mass="0.06401053299405814" group="1" solref=".006 1" conaffinity="3" rgba=".68 .71 .73 1" />
+          <body name="m19_1">
+            <joint name="j19_1" type="slide" axis="0 0 1" pos="0 -0 0.168" damping="6" armature=".002" range="-.010 .028" stiffness="800" />
+            <geom type="cylinder" pos="0 0 0.1245" size="0.0285 0.0295" mass="0.049692387455913554" group="1" solref=".006 1" conaffinity="3" rgba=".88 .59 .28 1" />
+            <geom type="cylinder" pos="0 0 0.159" size="0.032 0.005" mass="0.010618131212181163" group="1" solref=".006 1" conaffinity="3" rgba=".88 .59 .28 1" />
+            <geom type="cylinder" pos="0 0 0.175" size="0.03 0.011" mass="0.020531152148553413" group="1" solref=".006 1" conaffinity="3" rgba=".88 .59 .28 1" />
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+  <actuator>
+    <velocity name="a4_1" joint="j4_1" kv="0.4" forcerange="-1.7 1.7" />
+    <velocity name="a8_1" joint="j8_1" kv="0.4" forcerange="-1.7 1.7" />
+    <position name="a9_1" joint="j9_1" kv="1.1" forcerange="-4 4" kp="16" />
+    <velocity name="a14_1" joint="j14_1" kv="0.4" forcerange="-1.7 1.7" />
+    <velocity name="a24_1" joint="j24_1" kv="0.4" forcerange="-1.7 1.7" />
+  </actuator>
+</mujoco>

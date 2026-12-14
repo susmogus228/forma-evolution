@@ -1,0 +1,14 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.png binary
+*.gz binary
+*.blend binary
+engine/web/three.min.js -diff
+engine/web/parts.js -diff
+engine/web/stage.js -diff
+engine/web/replays/*.js -diff
+engine/proof/** linguist-generated=true
+engine/web/three.min.js linguist-vendored=true
+engine/web/parts.js linguist-generated=true
+engine/web/stage.js linguist-generated=true
+engine/web/replays/*.js linguist-generated=true
